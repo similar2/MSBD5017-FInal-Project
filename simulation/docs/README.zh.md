@@ -4,7 +4,7 @@
 
 ## 运行程序
 
-请先进入本仓库的 `simulation/` 目录，再执行命令。环境设置、测试及完整运行步骤请参见[英文运行说明](../README.md)。默认用 Notebook 读取已归档的 `results/`，独立压力回放和隔夜融资实验可直接运行。主实验使用仓库内的 `run_simulation/` 仿真引擎。完整运行的默认输出位置为 `generated/full/`。
+请先进入本仓库的 `simulation/` 目录，再执行命令。环境设置、测试及完整运行步骤请参见[英文运行说明](../../README.md)。默认用 Notebook 读取已归档的 `results/`，独立压力回放和隔夜融资实验可直接运行。主实验使用仓库内的 `run_simulation/` 仿真引擎。完整运行的默认输出位置为 `generated/full/`。
 
 ## 代码和结果
 

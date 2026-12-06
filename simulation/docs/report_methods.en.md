@@ -26,4 +26,4 @@ The model exports payment-level delay and status rows plus bank-level accounting
 
 ## Reproducibility
 
-All inputs are plain JSON and all event ordering uses `(timestamp, priority, insertion order)`. Re-running a scenario gives identical output. The command examples in `README.md` produce separate RTGS and CBDC output files for baseline and stress cases.
+All inputs are plain JSON and all event ordering uses `(timestamp, priority, insertion order)`. Re-running a scenario gives identical output. The [engine command examples](../run_simulation/README.en.md) produce separate RTGS and CBDC output files for baseline and stress cases.

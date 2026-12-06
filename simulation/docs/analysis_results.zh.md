@@ -10,7 +10,7 @@
 
 延迟基于第 72 小时前已结算的支付。P95 先在每次运行内计算，再对各随机种子取平均。系统峰值积压在每个事件时间点处理完后统计。资金和支付金额使用合成货币单位。文中的配对差以 24/7 wCBDC 减 RTGS 计算，并用未舍入的数据计算。
 
-参见[实验参数和运行记录](results/manifest.json)及[逐次运行指标](results/run_metrics.csv)。
+参见[实验参数和运行记录](../results/manifest.json)及[逐次运行指标](../results/run_metrics.csv)。
 
 ## 1. 正常场景下的结算时间与积压
 
@@ -30,7 +30,7 @@ P95 延迟约下降 **78%**，系统峰值积压约下降 **65%**。这两项改
 
 **预期判断。** 符合预期。持续结算使有资金支持的非营业时段支付可以更早完成，额外的 RTGS 营业窗口则大幅缩小了期末差距。
 
-参见[场景汇总](results/scenario_summary.csv)、[逐种子配对结果](results/paired_deltas.csv)、[累计结算图](results/figures/01_cumulative_settlement.png)和[逐小时积压与吞吐量](results/figures/02_backlog_and_throughput.png)。
+参见[场景汇总](../results/scenario_summary.csv)、[逐种子配对结果](../results/paired_deltas.csv)、[累计结算图](../results/figures/01_cumulative_settlement.png)和[逐小时积压与吞吐量](../results/figures/02_backlog_and_throughput.png)。
 
 ## 2. 压力场景下的银行余额约束
 
@@ -50,7 +50,7 @@ P95 延迟约下降 **78%**，系统峰值积压约下降 **65%**。这两项改
 
 **预期判断。** 符合预期。延长营业时间可以缩短已有资金支持的支付等待。能否完成支付还取决于付款银行的余额、待收款何时到账以及可获得的融资。
 
-参见[敏感性分析图](results/figures/04_parameter_sensitivity.png)和[机制实验结果](results/mechanism_summary.csv)。
+参见[敏感性分析图](../results/figures/04_parameter_sensitivity.png)和[机制实验结果](../results/mechanism_summary.csv)。
 
 ## 3. 达到相同结算目标所需的起始资金
 
@@ -67,7 +67,7 @@ P95 延迟约下降 **78%**，系统峰值积压约下降 **65%**。这两项改
 
 **预期判断。** 部分支持资金节省的预期。持续结算在部分配对中降低了达到同一按笔数目标的资金需求。估计幅度取决于余额分布、观察窗口、预算网格和目标口径。
 
-参见[资金达标曲线](results/figures/03_liquidity_and_service_level.png)、[逐种子达标预算](results/funding_threshold_by_seed.csv)及[达标预算汇总](results/funding_threshold_summary.csv)。
+参见[资金达标曲线](../results/figures/03_liquidity_and_service_level.png)、[逐种子达标预算](../results/funding_threshold_by_seed.csv)及[达标预算汇总](../results/funding_threshold_summary.csv)。
 
 ## 4. Repo 融资额度与结算表现
 
@@ -82,7 +82,7 @@ P95 延迟约下降 **78%**，系统峰值积压约下降 **65%**。这两项改
 
 **预期判断。** 符合当前融资规则的预期。额度和可用时段影响能否结算，费率在本算例中决定已提款资金的费用。
 
-参见[Repo 与对手方传导实验结果](results/mechanism_summary.csv)。
+参见[Repo 与对手方传导实验结果](../results/mechanism_summary.csv)。
 
 ## 结论与适用范围
 
@@ -90,4 +90,4 @@ P95 延迟约下降 **78%**，系统峰值积压约下降 **65%**。这两项改
 
 结果来自四家合成银行和预先生成的支付清单，使用固定营业窗口、简化的支付队列及 repo 规则。30 个种子用于描述这些假设下的模拟差异。若要估算香港实际运行中的流动性预算或融资成本，需要真实支付数据、机构余额和实际融资安排。
 
-参见[英文实验设计与结果稿](report_experiments.en.md)及[可复现分析 Notebook](Settlement_Liquidity_Analysis.ipynb)。
+参见[英文实验设计与结果稿](report_experiments.en.md)及[可复现分析 Notebook](../Settlement_Liquidity_Analysis.ipynb)。

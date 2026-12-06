@@ -53,4 +53,4 @@
 
 ## 可复现性
 
-所有输入均为普通 JSON 文件，事件顺序按照 `(timestamp, priority, insertion order)` 确定。相同场景文件重复运行会产生相同结果。`README.md` 中的命令可以分别生成基线和压力场景下的 RTGS 与 24/7 wCBDC 输出文件，供后续实验和图表分析使用。
+所有输入均为普通 JSON 文件，事件顺序按照 `(timestamp, priority, insertion order)` 确定。相同场景文件重复运行会产生相同结果。[仿真模块说明](../run_simulation/README.md)中的命令可以分别生成基线和压力场景下的 RTGS 与 24/7 wCBDC 输出文件，供后续实验和图表分析使用。

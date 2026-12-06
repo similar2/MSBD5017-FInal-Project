@@ -54,7 +54,7 @@ The experiments use a synthetic four-bank network, exogenous submissions, stylis
 
 ### Figure captions
 
-1. **Cumulative settlement.** Percentages use all scheduled payments as the denominator. The vertical line marks the end of submissions at hour 48. [Figure 1](results/figures/01_cumulative_settlement.png)
-2. **System backlog and hourly throughput.** Curves show hourly means across seeds. The third-day RTGS opening appears after hour 48. [Figure 2](results/figures/02_backlog_and_throughput.png)
-3. **Initial liquidity and settlement target attainment.** Each point gives the share of seeds reaching 99% count settlement by hour 72 with the indicated budget and liquidity distribution. [Figure 3](results/figures/03_liquidity_and_service_level.png)
-4. **Parameter sensitivity.** Points show the mean hour-72 settlement rate and the mean run-level P95 delay by scenario and mode. The settlement-rate axis is zoomed to show differences in the observed range. [Figure 4](results/figures/04_parameter_sensitivity.png)
+1. **Cumulative settlement.** Percentages use all scheduled payments as the denominator. The vertical line marks the end of submissions at hour 48. [Figure 1](../results/figures/01_cumulative_settlement.png)
+2. **System backlog and hourly throughput.** Curves show hourly means across seeds. The third-day RTGS opening appears after hour 48. [Figure 2](../results/figures/02_backlog_and_throughput.png)
+3. **Initial liquidity and settlement target attainment.** Each point gives the share of seeds reaching 99% count settlement by hour 72 with the indicated budget and liquidity distribution. [Figure 3](../results/figures/03_liquidity_and_service_level.png)
+4. **Parameter sensitivity.** Points show the mean hour-72 settlement rate and the mean run-level P95 delay by scenario and mode. The settlement-rate axis is zoomed to show differences in the observed range. [Figure 4](../results/figures/04_parameter_sensitivity.png)

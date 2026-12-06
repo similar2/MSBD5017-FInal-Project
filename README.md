@@ -13,9 +13,10 @@ Read the [final technical report](Final%20Technical%20Report.pdf).
 | `run_experiments.py`, `experiment_design.py`, `validation.py` | Main study runner, seeded scenario generator, and regression and reconciliation checks |
 | `stress_replay.py`, `overnight_funding_sweep.py` | Standalone outage, payment-surge, and overnight funding experiments |
 | `plot_results.py` | Plotting functions used by the main runner |
-| `results/` | Main study manifest, summaries, compressed case inputs and transaction results, and charts |
+| [docs/](simulation/docs/) | Analysis notes, model methods, and Chinese instructions |
+| `results/` | Main study manifest, summaries, compressed case inputs and transaction results, and PNG charts |
 | `supplementary_results/` | Archived tables and figures for the standalone experiments |
-| [English experiment report](simulation/report_experiments.en.md) | Methods, results, and limitations |
+| [English experiment report](simulation/docs/report_experiments.en.md) | Methods, results, and limitations |
 
 ## Setup
 
