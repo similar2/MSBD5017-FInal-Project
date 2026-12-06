@@ -1,0 +1,9 @@
+scenario,mode,runs,cohort_count,cohort_value,cohort_p95_hours,cohort_pending_before_0900_count,cohort_pending_before_0900_pct,cohort_pending_h72,all_pending_h72,cohort_settled_within_hour_of_return_pct,non_a_payments_delayed_vs_baseline
+outage_at_close,rtgs,30,24.7,465.233333,19.082222,24.7,100.0,0,8.066667,0.0,1.033333
+outage_midday,rtgs,30,23.866667,445.333333,4.035556,0.266667,1.119048,0,8.033333,97.619048,0.2
+overnight_surge,rtgs,30,24,1041.133333,16.322222,24,100.0,0.033333,8.066667,,
+surge_no_shift_control,rtgs,30,24,1041.133333,14.295556,3.233333,13.472222,0,8.033333,,
+outage_at_close,cbdc_24_7,30,24.7,465.233333,7.498889,1.066667,4.596048,0,7,90.538155,1.1
+outage_midday,cbdc_24_7,30,23.866667,445.333333,3.796667,0.1,0.436508,0,6.966667,97.619048,0.2
+overnight_surge,cbdc_24_7,30,24,1041.133333,7.761944,1.233333,5.138889,0.066667,6.833333,,
+surge_no_shift_control,cbdc_24_7,30,24,1041.133333,6.65,0.866667,3.611111,0.033333,6.966667,,

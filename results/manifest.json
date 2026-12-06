@@ -1,0 +1,206 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "seed_count": 30,
+  "seeds": [
+    501701,
+    501702,
+    501703,
+    501704,
+    501705,
+    501706,
+    501707,
+    501708,
+    501709,
+    501710,
+    501711,
+    501712,
+    501713,
+    501714,
+    501715,
+    501716,
+    501717,
+    501718,
+    501719,
+    501720,
+    501721,
+    501722,
+    501723,
+    501724,
+    501725,
+    501726,
+    501727,
+    501728,
+    501729,
+    501730
+  ],
+  "simulation_runs": 4214,
+  "arrival_end_hour": 48,
+  "last_observation_hour": 72,
+  "service_target_pct": 99.0,
+  "baseline_liquidity_shares": [
+    0.35,
+    0.25,
+    0.2,
+    0.2
+  ],
+  "stress_liquidity_shares": [
+    0.0875,
+    0.35,
+    0.28125,
+    0.28125
+  ],
+  "initial_liquidity_grid": [
+    160,
+    240,
+    320,
+    400,
+    480,
+    560,
+    640,
+    720,
+    800,
+    880,
+    960,
+    1040,
+    1120,
+    1200,
+    1280,
+    1360,
+    1440,
+    1520,
+    1600,
+    1680,
+    1760,
+    1840,
+    1920,
+    2000,
+    2080,
+    2160,
+    2240,
+    2320,
+    2400
+  ],
+  "settings": [
+    {
+      "group": "core",
+      "label": "baseline",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "core",
+      "label": "major_bank_shortfall",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": true
+    },
+    {
+      "group": "core",
+      "label": "business_hours_only",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.0,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "core",
+      "label": "system_liquidity_shortfall",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 400,
+      "stress_distribution": false
+    },
+    {
+      "group": "core",
+      "label": "off_hours_surge",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.55,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "volume_0.5x",
+      "daily_payments": 60,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "volume_2x",
+      "daily_payments": 240,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "amount_0.75x",
+      "daily_payments": 120,
+      "amount_scale": 0.75,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "amount_1.5x",
+      "daily_payments": 120,
+      "amount_scale": 1.5,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "liquidity_1.5x",
+      "daily_payments": 120,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 1200,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "high_volume_low_liquidity",
+      "daily_payments": 240,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 400,
+      "stress_distribution": false
+    },
+    {
+      "group": "sensitivity",
+      "label": "major_bank_high_volume",
+      "daily_payments": 240,
+      "amount_scale": 1.0,
+      "off_hours_share": 0.2,
+      "initial_total": 800,
+      "stress_distribution": true
+    }
+  ],
+  "validation": [
+    "RTGS reopening clears the funded three-bank chain in either bank-list order.",
+    "Restricted repo opens at 09:00 in both modes, and explicit overnight access works.",
+    "The opening boundary is inclusive and the closing boundary is exclusive.",
+    "A closed three-bank funding cycle stays blocked with insufficient seed cash.",
+    "Repeating a seeded input reproduces the full payment and bank output.",
+    "Input/output reconciliation, chronological settlement, operating hours, and balances checked for every simulation run."
+  ]
+}

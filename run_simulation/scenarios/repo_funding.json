@@ -1,0 +1,26 @@
+{
+  "mode": "cbdc_24_7",
+  "horizon_hours": 12,
+  "opening_hour": 9,
+  "closing_hour": 17,
+  "queue_retry_hours": 0.25,
+  "banks": [
+    {"bank_id": "A", "initial_liquidity": 20},
+    {"bank_id": "B", "initial_liquidity": 20},
+    {"bank_id": "C", "initial_liquidity": 20}
+  ],
+  "funding": {
+    "enabled": true,
+    "limit_per_bank": 50,
+    "lender_pool": 50,
+    "cost_bps": 100,
+    "business_hours_only": false,
+    "overnight_access": false,
+    "hoarding_banks": []
+  },
+  "payments": [
+    {"payment_id": "r01", "timestamp": 10, "sender": "A", "receiver": "B", "amount": 45},
+    {"payment_id": "r02", "timestamp": 10.1, "sender": "B", "receiver": "C", "amount": 45},
+    {"payment_id": "r03", "timestamp": 10.2, "sender": "C", "receiver": "A", "amount": 45}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "cbdc_24_7",
+  "horizon_hours": 12,
+  "banks": [
+    {"bank_id": "A", "initial_liquidity": 0},
+    {"bank_id": "B", "initial_liquidity": 0},
+    {"bank_id": "C", "initial_liquidity": 100}
+  ],
+  "funding": {"enabled": false, "overnight_access": false},
+  "payments": [
+    {"payment_id": "c01", "timestamp": 10, "sender": "A", "receiver": "B", "amount": 50},
+    {"payment_id": "c02", "timestamp": 10.01, "sender": "B", "receiver": "C", "amount": 50},
+    {"payment_id": "c03", "timestamp": 10.02, "sender": "C", "receiver": "A", "amount": 50}
+  ]
+}

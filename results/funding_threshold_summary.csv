@@ -1,0 +1,5 @@
+scenario,mode,seeds,seeds_reaching_target,median_tested_minimum,mean_value_pct_at_tested_minimum
+baseline_shares,cbdc_24_7,30,30,960.00000000,98.56958568
+baseline_shares,rtgs,30,30,1080.00000000,99.15740124
+major_bank_shares,cbdc_24_7,30,22,920.00000000,98.48321565
+major_bank_shares,rtgs,30,22,920.00000000,99.11928082

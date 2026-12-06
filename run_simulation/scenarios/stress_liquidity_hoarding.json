@@ -1,0 +1,34 @@
+{
+  "mode": "rtgs",
+  "horizon_hours": 24,
+  "opening_hour": 9,
+  "closing_hour": 17,
+  "queue_retry_hours": 0.25,
+  "banks": [
+    {"bank_id": "A", "initial_liquidity": 80},
+    {"bank_id": "B", "initial_liquidity": 55},
+    {"bank_id": "C", "initial_liquidity": 55},
+    {"bank_id": "D", "initial_liquidity": 80}
+  ],
+  "funding": {
+    "enabled": true,
+    "limit_per_bank": 35,
+    "lender_pool": 35,
+    "cost_bps": 75,
+    "business_hours_only": true,
+    "overnight_access": false,
+    "hoarding_banks": ["B", "C"]
+  },
+  "payments": [
+    {"payment_id": "s01", "timestamp": 8.00, "sender": "A", "receiver": "B", "amount": 70},
+    {"payment_id": "s02", "timestamp": 8.05, "sender": "B", "receiver": "C", "amount": 65},
+    {"payment_id": "s03", "timestamp": 8.10, "sender": "C", "receiver": "D", "amount": 65},
+    {"payment_id": "s04", "timestamp": 8.15, "sender": "D", "receiver": "A", "amount": 65},
+    {"payment_id": "s05", "timestamp": 12.00, "sender": "A", "receiver": "C", "amount": 75},
+    {"payment_id": "s06", "timestamp": 12.05, "sender": "C", "receiver": "B", "amount": 70},
+    {"payment_id": "s07", "timestamp": 12.10, "sender": "B", "receiver": "D", "amount": 70},
+    {"payment_id": "s08", "timestamp": 12.15, "sender": "D", "receiver": "A", "amount": 70},
+    {"payment_id": "s09", "timestamp": 22.00, "sender": "A", "receiver": "B", "amount": 60},
+    {"payment_id": "s10", "timestamp": 22.05, "sender": "B", "receiver": "C", "amount": 60}
+  ]
+}
