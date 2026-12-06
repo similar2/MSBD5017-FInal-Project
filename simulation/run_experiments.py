@@ -160,7 +160,7 @@ def execute(output, seed_count=DEFAULT_SEEDS):
     if not (ENGINE / "run_simulation.py").is_file():
         raise FileNotFoundError(
             "Full experiments require the original run_simulation/run_simulation.py "
-            "and its settlement_sim package. See README.md for the repository layout "
+            "and its settlement_sim package. See the top-level README.md for the repository layout "
             "and the commands that work with the archived results."
         )
     if str(ENGINE) not in sys.path:

@@ -2,9 +2,11 @@
 
 MSBD 5017, Group 8. This repository contains the Python experiment drivers, notebook, and archived results for a paired comparison of scheduled real-time gross settlement (RTGS) and continuous wholesale CBDC settlement. Both modes receive the same synthetic payment schedules and starting balances.
 
+Read the [final technical report](Final%20Technical%20Report.pdf).
+
 ## What's included
 
-| Path | Contents |
+| Path within `simulation/` | Contents |
 |---|---|
 | `Settlement_Liquidity_Analysis.ipynb` | Walkthrough of the archived comparisons, figures, and validation record |
 | `run_simulation/` | Discrete-event settlement engine, single-scenario CLI, and sample JSON scenarios |
@@ -13,15 +15,16 @@ MSBD 5017, Group 8. This repository contains the Python experiment drivers, note
 | `plot_results.py` | Plotting functions used by the main runner |
 | `results/` | Main study manifest, summaries, compressed case inputs and transaction results, and charts |
 | `supplementary_results/` | Archived tables and figures for the standalone experiments |
-| [English experiment report](report_experiments.en.md) | Methods, results, and limitations |
+| [English experiment report](simulation/report_experiments.en.md) | Methods, results, and limitations |
 
 ## Setup
 
-Use Python 3.13, as recorded in [the experiment manifest](results/manifest.json). Run commands from the repository root. The Python code runs locally without a separate build or deployment step.
+Use Python 3.13, as recorded in [the experiment manifest](simulation/results/manifest.json). Start at the repository root and enter `simulation/` using the setup commands below. The Python code runs locally without a separate build or deployment step.
 
 **macOS or Linux**
 
 ```sh
+cd simulation
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -30,6 +33,7 @@ python -m pip install -r requirements.txt
 **Windows PowerShell**
 
 ```powershell
+cd simulation
 py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -37,7 +41,7 @@ python -m pip install -r requirements.txt
 
 ## Review the archive and reproduce supplementary results
 
-Open the notebook from the repository root with the environment above as the Python kernel. Run all cells with `REBUILD_RESULTS = False` to read the bundled results.
+Open the notebook from `simulation/` with the environment above as the Python kernel. Run all cells with `REBUILD_RESULTS = False` to read the bundled results.
 
 ```sh
 python -B stress_replay.py
